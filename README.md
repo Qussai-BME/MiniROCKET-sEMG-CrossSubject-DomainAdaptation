@@ -1,7 +1,7 @@
 # MiniROCKET sEMG — Cross-Subject Benchmark of Unsupervised Domain Adaptation (NinaPro DB2, DB3, DB7)
 
 [![DOI (this version, v2.0.0)](https://zenodo.org/badge/DOI/10.5281/zenodo.23136515.svg)](https://doi.org/10.5281/zenodo.23136515)
-[![DOI (all versions)](https://zenodo.org/badge/DOI/10.5281/zenodo.21940500.svg)](https://doi.org/10.5281/zenodo.21940500)
+
 
 Companion code and results of the manuscript
 **"Cross-Subject sEMG Gesture Recognition with Reference MiniROCKET: A Multi-Seed Benchmark of Unsupervised Domain Adaptation on NinaPro DB2, DB3 and DB7"**
