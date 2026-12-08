@@ -2,6 +2,7 @@
 
 [![DOI (this version, v2.0.0)](https://zenodo.org/badge/DOI/10.5281/zenodo.23136515.svg)](https://doi.org/10.5281/zenodo.23136515)
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/qussai-bme/minirocket-semg-crosssubject-domainadaptation?utm_source=readme&utm_medium=badge)
 
 Companion code and results of the manuscript
 **"Cross-Subject sEMG Gesture Recognition with Reference MiniROCKET: A Multi-Seed Benchmark of Unsupervised Domain Adaptation on NinaPro DB2, DB3 and DB7"**
